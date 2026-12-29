@@ -38,20 +38,29 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <img src="images/app/home-dashboard-dark.png" alt="Home Dashboard (Dark Mode)" width="260" /><br />
-      <sub><b>Home Dashboard (Dark Mode)</b><br />Live prayer countdown, Hijri date &amp; quick tools</sub>
+    <td align="center" width="25%">
+      <img src="images/app/home-dashboard.png" alt="Home Dashboard" width="220" /><br />
+      <sub><b>Home Dashboard</b><br />Live prayer countdown, Hijri date &amp; quick tools</sub>
     </td>
-    <td align="center" width="33%">
-      <img src="images/app/allah-names.png" alt="99 Names of Allah" width="260" /><br />
-      <sub><b>99 Names of Allah</b><br />Arabic calligraphy, meanings &amp; Hadith citations</sub>
+    <td align="center" width="25%">
+      <img src="images/app/prayer-times.png" alt="Prayer Times" width="220" /><br />
+      <sub><b>Prayer Times</b><br />Daily Salah schedule &amp; prohibited-time alerts</sub>
     </td>
-    <td align="center" width="33%">
-      <img src="images/app/digital-tasbeeh.png" alt="Digital Tasbeeh" width="260" /><br />
-      <sub><b>Digital Tasbeeh</b><br />Calm counter with targets &amp; saved sessions</sub>
+    <td align="center" width="25%">
+      <img src="images/app/quran-reader.png" alt="Quran Reader" width="220" /><br />
+      <sub><b>Quran Reader</b><br />Arabic script, phonetic guide, audio &amp; tafsir</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="images/app/allah-names.png" alt="99 Names of Allah" width="220" /><br />
+      <sub><b>99 Names of Allah</b><br />Reflections, duas &amp; verified citations</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="images/app/digital-tasbeeh.png" alt="Digital Tasbeeh" width="220" /><br />
+  <sub><b>Digital Tasbeeh</b> — Calm counter with targets &amp; saved sessions</sub>
+</p>
 
 ---
 
@@ -60,7 +69,13 @@
 Custom **Django Unfold** admin dashboard styled with NOOR's emerald-and-gold palette (Light & Dark mode, mobile responsive) for managing multilingual content, verified sources, users, and push announcements.
 
 <p align="center">
-  <img src="images/admin/admin-dashboard-dark.png" alt="NOOR Admin Dashboard" width="100%" />
+  <img src="images/admin/admin-dashboard.png" alt="NOOR Admin Dashboard" width="100%" /><br />
+  <sub><b>Operations Dashboard</b> — Content pipeline, EN/BN/AR coverage parity &amp; push metrics</sub>
+</p>
+
+<p align="center">
+  <img src="images/admin/admin-content-studio.png" alt="NOOR Content Studio" width="100%" /><br />
+  <sub><b>Multilingual Content Studio</b> — Sourced Dua, Azkar, Stories &amp; 99 Names management</sub>
 </p>
 
 <p align="center">
