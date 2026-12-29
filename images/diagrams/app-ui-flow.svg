@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 940" width="1440" height="940" role="img" aria-labelledby="title desc">
+  <title id="title">NOOR Flutter App UI Flow &amp; Route Map</title>
+  <desc>Updated screen-by-screen UI architecture matching exact NOOR AppRoutes across onboarding, auth, 5-tab shell, and secondary modules.</desc>
+  <style>
+    .bg { fill: #FAF3E1; }
+    .panel { fill: #FFFFFF; stroke: #CBD6CC; stroke-width: 1.5; rx: 14; }
+    .emerald { fill: #064633; rx: 12; }
+    .emeraldSoft { fill: #E9F2EC; stroke: #0B6B50; stroke-width: 1.2; rx: 10; }
+    .goldSoft { fill: #FFF4D8; stroke: #C6A15B; stroke-width: 1.2; rx: 10; }
+    .screen { fill: #F7F4EC; stroke: #0B6B50; stroke-width: 1.5; rx: 10; }
+    .h1 { font: 800 26px Inter, system-ui, sans-serif; fill: #064633; }
+    .sub { font: 500 13px Inter, system-ui, sans-serif; fill: #5F7268; }
+    .sec { font: 700 13px Inter, system-ui, sans-serif; fill: #FFFFFF; letter-spacing: 0.8px; }
+    .cardTitle { font: 700 12.5px Inter, system-ui, sans-serif; fill: #064633; }
+    .route { font: 500 10.5px 'JetBrains Mono', monospace; fill: #5F7268; }
+    .tag { font: 700 9.5px Inter, system-ui, sans-serif; fill: #8E6C23; }
+    .arrow { stroke: #0B6B50; stroke-width: 2; fill: none; marker-end: url(#arr); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0B6B50"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="940" class="bg"/>
+  <text x="42" y="48" class="h1">NOOR Flutter App — Updated UI Flow &amp; Route Map</text>
+  <text x="42" y="70" class="sub">Aligned with lib/app/router/app_routes.dart &amp; GoRouter • Languages: EN / বাংলা / العربية • Light &amp; Dark Emerald-Gold Theme • Guest Mode Supported</text>
+
+  <!-- Row 1: Onboarding & Authentication -->
+  <rect x="36" y="96" width="1368" height="168" class="panel"/>
+  <rect x="52" y="110" width="320" height="28" class="emerald"/>
+  <text x="66" y="129" class="sec">1. ONBOARDING &amp; AUTHENTICATION</text>
+
+  <g transform="translate(52,154)">
+    <rect width="150" height="88" class="screen"/>
+    <text x="14" y="28" class="cardTitle">Splash Screen</text>
+    <text x="14" y="46" class="route">/splash</text>
+    <text x="14" y="68" class="tag">Session / Locale Boot</text>
+
+    <path d="M150 44 L182 44" class="arrow"/>
+    <g transform="translate(184,0)">
+      <rect width="166" height="88" class="screen"/>
+      <text x="14" y="28" class="cardTitle">Language Selection</text>
+      <text x="14" y="46" class="route">/onboarding/language</text>
+      <text x="14" y="68" class="tag">EN • বাংলা • العربية</text>
+    </g>
+
+    <path d="M350 44 L382 44" class="arrow"/>
+    <g transform="translate(384,0)">
+      <rect width="162" height="88" class="screen"/>
+      <text x="14" y="28" class="cardTitle">Location Setup</text>
+      <text x="14" y="46" class="route">/location-setup</text>
+      <text x="14" y="68" class="tag">GPS / Manual + Cache</text>
+    </g>
+
+    <path d="M546 44 L578 44" class="arrow"/>
+    <g transform="translate(580,0)">
+      <rect width="176" height="88" class="emeraldSoft"/>
+      <text x="14" y="28" class="cardTitle">Login / Guest Gate</text>
+      <text x="14" y="46" class="route">/login</text>
+      <text x="14" y="68" class="tag">Auth or Explore as Guest</text>
+    </g>
+
+    <g transform="translate(778,0)">
+      <rect width="166" height="88" class="goldSoft"/>
+      <text x="14" y="28" class="cardTitle">Register Account</text>
+      <text x="14" y="46" class="route">/register</text>
+      <text x="14" y="68" class="tag">Password Policy + UX</text>
+    </g>
+
+    <g transform="translate(966,0)">
+      <rect width="170" height="88" class="goldSoft"/>
+      <text x="14" y="28" class="cardTitle">Email Verification</text>
+      <text x="14" y="46" class="route">/verify-email</text>
+      <text x="14" y="68" class="tag">6-Digit OTP + Cooldown</text>
+    </g>
+
+    <g transform="translate(1158,0)">
+      <rect width="176" height="88" class="goldSoft"/>
+      <text x="14" y="28" class="cardTitle">Forgot Password</text>
+      <text x="14" y="46" class="route">/forgot-password</text>
+      <text x="14" y="68" class="tag">UID + Token Reset</text>
+    </g>
+  </g>
+
+  <!-- Row 2: 5-Tab Main Shell -->
+  <rect x="36" y="286" width="1368" height="216" class="panel"/>
+  <rect x="52" y="300" width="320" height="28" class="emerald"/>
+  <text x="66" y="319" class="sec">2. MAIN 5-TAB SHELL (StatefulShellRoute)</text>
+
+  <g transform="translate(52,344)">
+    <g transform="translate(0,0)">
+      <rect width="250" height="136" class="emeraldSoft"/>
+      <text x="16" y="28" class="cardTitle">Tab 1 • Home Dashboard</text>
+      <text x="16" y="46" class="route">/home</text>
+      <text x="16" y="68" class="sub">• Current &amp; Next Prayer Card</text>
+      <text x="16" y="86" class="sub">• Offline Cache &amp; Guest Banner</text>
+      <text x="16" y="104" class="sub">• Continue Reading &amp; Quick Grid</text>
+      <text x="16" y="122" class="tag">Syncs Local Prayer + Daily Alerts</text>
+    </g>
+
+    <g transform="translate(270,0)">
+      <rect width="250" height="136" class="emeraldSoft"/>
+      <text x="16" y="28" class="cardTitle">Tab 2 • Holy Quran</text>
+      <text x="16" y="46" class="route">/quran</text>
+      <text x="16" y="68" class="sub">• 114 Surah Catalog &amp; Search</text>
+      <text x="16" y="86" class="sub">• Translation &amp; Tafsir Reader</text>
+      <text x="16" y="104" class="sub">• Recitation Audio Player</text>
+      <text x="16" y="122" class="tag">Bookmarks &amp; Progress (Auth)</text>
+    </g>
+
+    <g transform="translate(540,0)">
+      <rect width="250" height="136" class="emeraldSoft"/>
+      <text x="16" y="28" class="cardTitle">Tab 3 • Prayer &amp; Tracker</text>
+      <text x="16" y="46" class="route">/prayer</text>
+      <text x="16" y="68" class="sub">• Daily Waqt + Friday Jummah</text>
+      <text x="16" y="86" class="sub">• Forbidden Times, Tahajjud/Ishraq</text>
+      <text x="16" y="104" class="sub">• 5-Waqt Daily Tracker &amp; Stats</text>
+      <text x="16" y="122" class="tag">Offline Prayer Fallback Cache</text>
+    </g>
+
+    <g transform="translate(810,0)">
+      <rect width="250" height="136" class="emeraldSoft"/>
+      <text x="16" y="28" class="cardTitle">Tab 4 • Dua &amp; Azkar</text>
+      <text x="16" y="46" class="route">/dua</text>
+      <text x="16" y="68" class="sub">• Category Filter Chips</text>
+      <text x="16" y="86" class="sub">• Arabic + Translation + Fojilot</text>
+      <text x="16" y="104" class="sub">• Verified Quran/Hadith Citations</text>
+      <text x="16" y="122" class="tag">Saved Duas (Auth)</text>
+    </g>
+
+    <g transform="translate(1080,0)">
+      <rect width="254" height="136" class="emeraldSoft"/>
+      <text x="16" y="28" class="cardTitle">Tab 5 • Profile &amp; Settings</text>
+      <text x="16" y="46" class="route">/profile</text>
+      <text x="16" y="68" class="sub">• Edit Name &amp; Avatar (Save-gated)</text>
+      <text x="16" y="86" class="sub">• Notifications &amp; Preferences</text>
+      <text x="16" y="104" class="sub">• Privacy, Data Export &amp; Legal</text>
+      <text x="16" y="122" class="tag">Logout Loader + Delete Guard</text>
+    </g>
+  </g>
+
+  <!-- Row 3: Secondary Feature Modules -->
+  <rect x="36" y="524" width="1368" height="320" class="panel"/>
+  <rect x="52" y="538" width="380" height="28" class="emerald"/>
+  <text x="66" y="557" class="sec">3. SECONDARY SCREENS &amp; FEATURE MODULES</text>
+
+  <!-- Column 1: Quran & Prayer -->
+  <g transform="translate(52,582)">
+    <text x="0" y="12" class="tag">QURAN &amp; PRAYER SUB-ROUTES</text>
+    <rect y="22" width="314" height="50" class="screen"/>
+    <text x="14" y="44" class="cardTitle">Quran Reader (Ayah / Tafsir)</text>
+    <text x="14" y="60" class="route">/quran/read/:chapterId?verse=N</text>
+
+    <rect y="80" width="314" height="50" class="screen"/>
+    <text x="14" y="102" class="cardTitle">Quran Audio Player &amp; Bookmarks</text>
+    <text x="14" y="118" class="route">/quran/audio  •  /quran/bookmarks  •  /quran/settings</text>
+
+    <rect y="138" width="314" height="50" class="screen"/>
+    <text x="14" y="160" class="cardTitle">Qibla Compass</text>
+    <text x="14" y="176" class="route">/prayer/qibla</text>
+
+    <rect y="196" width="314" height="50" class="screen"/>
+    <text x="14" y="218" class="cardTitle">Prayer Settings (Method / Madhhab)</text>
+    <text x="14" y="234" class="route">/settings/prayer</text>
+  </g>
+
+  <!-- Column 2: Dua, Azkar & Tasbeeh -->
+  <g transform="translate(390,582)">
+    <text x="0" y="12" class="tag">LIFESTYLE &amp; REMEMBRANCE</text>
+    <rect y="22" width="314" height="50" class="screen"/>
+    <text x="14" y="44" class="cardTitle">Azkar Reader (Morning / Evening / Salah)</text>
+    <text x="14" y="60" class="route">/dua/azkar</text>
+
+    <rect y="80" width="314" height="50" class="screen"/>
+    <text x="14" y="102" class="cardTitle">Dua / Azkar / Name Detail View</text>
+    <text x="14" y="118" class="route">/dua/detail/:module/:stableKey</text>
+
+    <rect y="138" width="314" height="50" class="screen"/>
+    <text x="14" y="160" class="cardTitle">Digital Tasbeeh Counter</text>
+    <text x="14" y="176" class="route">/dua/tasbeeh  (Offline Queue + Confirm Delete)</text>
+
+    <rect y="196" width="314" height="50" class="screen"/>
+    <text x="14" y="218" class="cardTitle">Global Content Search</text>
+    <text x="14" y="234" class="route">/explore/search</text>
+  </g>
+
+  <!-- Column 3: Faith Services & Explore -->
+  <g transform="translate(728,582)">
+    <text x="0" y="12" class="tag">FAITH SERVICES &amp; EXPLORE</text>
+    <rect y="22" width="314" height="50" class="screen"/>
+    <text x="14" y="44" class="cardTitle">99 Names of Allah (Asmaul Husna)</text>
+    <text x="14" y="60" class="route">/explore/names  (Fojilot + Dua + Ref)</text>
+
+    <rect y="80" width="314" height="50" class="screen"/>
+    <text x="14" y="102" class="cardTitle">Hadith Collections &amp; Reader</text>
+    <text x="14" y="118" class="route">/explore/hadith  (Sunnah.com Proxy)</text>
+
+    <rect y="138" width="314" height="50" class="screen"/>
+    <text x="14" y="160" class="cardTitle">Islamic Stories &amp; Reader</text>
+    <text x="14" y="176" class="route">/explore/stories/:storyId</text>
+
+    <rect y="196" width="314" height="50" class="screen"/>
+    <text x="14" y="218" class="cardTitle">Hijri • Ramadan • Fasting • Zakat • Masjid</text>
+    <text x="14" y="234" class="route">/faith/calendar • /ramadan • /fasting • /zakat • /masjids</text>
+  </g>
+
+  <!-- Column 4: Profile & Notifications -->
+  <g transform="translate(1066,582)">
+    <text x="0" y="12" class="tag">ACCOUNT, ALERTS &amp; PRIVACY</text>
+    <rect y="22" width="320" height="50" class="screen"/>
+    <text x="14" y="44" class="cardTitle">Language &amp; Appearance</text>
+    <text x="14" y="60" class="route">/profile/appearance  (Light / Dark / System)</text>
+
+    <rect y="80" width="320" height="50" class="goldSoft"/>
+    <text x="14" y="102" class="cardTitle">Notification Preferences &amp; History</text>
+    <text x="14" y="118" class="route">/profile/notifications  (Prayer/Azkar/Quran/Dua)</text>
+
+    <rect y="138" width="320" height="50" class="screen"/>
+    <text x="14" y="160" class="cardTitle">Data &amp; Privacy (JSON Export + Legal)</text>
+    <text x="14" y="176" class="route">/profile/privacy  (/privacy/ • /terms/)</text>
+
+    <rect y="196" width="320" height="50" class="screen"/>
+    <text x="14" y="218" class="cardTitle">Delete Account (Guest-Guarded)</text>
+    <text x="14" y="234" class="route">/profile/delete-account  (DELETE + Password)</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="36" y="866" width="1368" height="44" rx="10" fill="#064633"/>
+  <text x="56" y="893" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#E6C875">PUSH DEEP-LINK ALLOWLIST ACTIVE  •  GLOBAL OFFLINE BANNER + LIVE GPS LISTENER  •  TRANSPARENT EDGE-TO-EDGE STATUS BAR  •  FULL ARB PARITY (727 KEYS × 3 LOCALES)</text>
+</svg>

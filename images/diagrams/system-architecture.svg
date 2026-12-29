@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 720" width="1320" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">NOOR System Architecture</title>
+  <desc>End-to-end architecture connecting Flutter mobile app, Vercel Django DRF backend, Neon PostgreSQL, and external providers.</desc>
+  <style>
+    .bg { fill: #F7F4EC; }
+    .box { fill: #FFFFFF; stroke: #0B6B50; stroke-width: 1.8; rx: 14; }
+    .darkBox { fill: #064633; rx: 14; }
+    .goldBox { fill: #FFF4D8; stroke: #C6A15B; stroke-width: 1.6; rx: 12; }
+    .ext { fill: #FFFFFF; stroke: #5F7268; stroke-width: 1.4; rx: 10; }
+    .t { font: 700 14px Inter, system-ui, sans-serif; fill: #064633; }
+    .tw { font: 700 15px Inter, system-ui, sans-serif; fill: #FFFFFF; }
+    .s { font: 500 11.5px Inter, system-ui, sans-serif; fill: #5F7268; }
+    .sw { font: 500 11px Inter, system-ui, sans-serif; fill: #DCE9E1; }
+    .mono { font: 500 10.5px 'JetBrains Mono', monospace; fill: #8E6C23; }
+    .line { stroke: #0B6B50; stroke-width: 2; fill: none; marker-end: url(#a); }
+    .dash { stroke: #C6A15B; stroke-width: 2; stroke-dasharray: 6 4; fill: none; marker-end: url(#ag); }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0B6B50"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C6A15B"/>
+    </marker>
+  </defs>
+
+  <rect width="1320" height="720" class="bg"/>
+  <text x="44" y="48" font-family="Inter, sans-serif" font-size="25" font-weight="800" fill="#064633">NOOR — End-to-End System Architecture</text>
+  <text x="44" y="70" class="s">Flutter Client • Serverless Django 5.2 + DRF on Vercel • Neon PostgreSQL • Sourced Providers &amp; Scheduled Push</text>
+
+  <!-- Client Layer -->
+  <rect x="44" y="128" width="290" height="440" class="box"/>
+  <text x="68" y="160" class="t">Flutter Mobile App (noor-app)</text>
+  <text x="68" y="180" class="mono">com.noorapp.companion</text>
+  <rect x="64" y="200" width="250" height="62" class="goldBox"/>
+  <text x="80" y="224" class="t" font-size="12.5">State &amp; Routing</text>
+  <text x="80" y="244" class="s">Riverpod • GoRouter (Allowlisted)</text>
+
+  <rect x="64" y="276" width="250" height="70" class="goldBox"/>
+  <text x="80" y="300" class="t" font-size="12.5">Security &amp; Networking</text>
+  <text x="80" y="318" class="s">FlutterSecureStorage • HTTPS-only</text>
+  <text x="80" y="334" class="s">Dio + AuthInterceptor (JWT Refresh)</text>
+
+  <rect x="64" y="360" width="250" height="86" class="goldBox"/>
+  <text x="80" y="384" class="t" font-size="12.5">Local Reminders &amp; Offline</text>
+  <text x="80" y="402" class="s">Prayer (5x) • Azkar (2x) • Quran • Dua</text>
+  <text x="80" y="418" class="s">Last GPS + Prayer Cache • Tasbeeh Q</text>
+  <text x="80" y="434" class="s">Edge-to-edge UI • EN / BN / AR</text>
+
+  <rect x="64" y="460" width="250" height="82" class="goldBox"/>
+  <text x="80" y="484" class="t" font-size="12.5">FCM Receiver</text>
+  <text x="80" y="502" class="s">Channel: noor_remote_push_v2</text>
+  <text x="80" y="518" class="s">Icon: ic_stat_noor (monochrome)</text>
+  <text x="80" y="534" class="s">Tap Routing: Prayer / Dua / Quran / Azkar</text>
+
+  <!-- API Arrow -->
+  <path d="M334 316 L432 316" class="line"/>
+  <text x="383" y="304" text-anchor="middle" class="mono">HTTPS + JWT</text>
+  <text x="383" y="334" text-anchor="middle" class="s">/api/v1/*</text>
+
+  <!-- Backend Layer -->
+  <rect x="436" y="108" width="410" height="480" class="darkBox"/>
+  <text x="462" y="142" class="tw">Django 5.2 + DRF (Vercel Serverless)</text>
+  <text x="462" y="162" fill="#E6C875" font-family="'JetBrains Mono', monospace" font-size="10.5">https://noor-backend-plum.vercel.app</text>
+
+  <g transform="translate(460,184)">
+    <rect width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="14" y="25" class="tw" font-size="12">accounts</text>
+    <text x="14" y="43" class="sw">JWT • OTP • Avatar • Export</text>
+
+    <rect x="188" width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="202" y="25" class="tw" font-size="12">content_management</text>
+    <text x="202" y="43" class="sw">Unfold Admin • Audit • CMS</text>
+
+    <rect y="72" width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="14" y="97" class="tw" font-size="12">prayer</text>
+    <text x="14" y="115" class="sw">Times • Qibla • Tracking</text>
+
+    <rect x="188" y="72" width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="202" y="97" class="tw" font-size="12">faith_services</text>
+    <text x="202" y="115" class="sw">Hijri • Zakat • Mosque • FCM</text>
+
+    <rect y="144" width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="14" y="169" class="tw" font-size="12">integrations</text>
+    <text x="14" y="187" class="sw">Quran Foundation OAuth2</text>
+
+    <rect x="188" y="144" width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="202" y="169" class="tw" font-size="12">hadith</text>
+    <text x="202" y="187" class="sw">Sunnah.com Server Proxy</text>
+
+    <rect y="216" width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="14" y="241" class="tw" font-size="12">islamic_lifestyle</text>
+    <text x="14" y="259" class="sw">Dua • Azkar • 99 • Tasbeeh</text>
+
+    <rect x="188" y="216" width="174" height="58" rx="10" fill="#0B5E46"/>
+    <text x="202" y="241" class="tw" font-size="12">islamic_stories</text>
+    <text x="202" y="259" class="sw">Chapters • Progress • Refs</text>
+
+    <rect y="294" width="362" height="84" rx="10" fill="#172520" stroke="#E6C875" stroke-width="1.2"/>
+    <text x="16" y="318" fill="#E6C875" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">Security &amp; Contract Layer</text>
+    <text x="16" y="338" class="sw">• Scoped Throttling  • Standardized Error Envelope Middleware</text>
+    <text x="16" y="356" class="sw">• SECURE_PROXY_SSL_HEADER • Admin-Only Swagger in Prod</text>
+    <text x="16" y="372" class="sw">• OpenAPI 3 Schema (135 ops) • Legal Pages (/privacy/, /terms/)</text>
+  </g>
+
+  <!-- External Services Column -->
+  <g transform="translate(948,108)">
+    <rect width="328" height="72" class="box"/>
+    <text x="18" y="29" class="t" font-size="13">Neon PostgreSQL (SSL)</text>
+    <text x="18" y="49" class="s">Users • Avatars • CMS • Logs • Devices</text>
+
+    <rect y="88" width="328" height="66" class="ext"/>
+    <text x="18" y="114" class="t" font-size="13">Firebase Cloud Messaging (FCM)</text>
+    <text x="18" y="134" class="s">Remote Push • Android/iOS Sound</text>
+
+    <rect y="170" width="328" height="66" class="ext"/>
+    <text x="18" y="196" class="t" font-size="13">Brevo Transactional Email</text>
+    <text x="18" y="216" class="s">6-Digit OTP Verification &amp; Reset</text>
+
+    <rect y="252" width="328" height="66" class="ext"/>
+    <text x="18" y="278" class="t" font-size="13">Quran Foundation Content API</text>
+    <text x="18" y="298" class="s">Chapters • Verses • Tafsir • Audio</text>
+
+    <rect y="334" width="328" height="66" class="ext"/>
+    <text x="18" y="360" class="t" font-size="13">Sunnah.com Official API</text>
+    <text x="18" y="380" class="s">Hadith Collections &amp; References</text>
+
+    <rect y="416" width="328" height="66" class="ext"/>
+    <text x="18" y="442" class="t" font-size="13">OSM Overpass / Photon</text>
+    <text x="18" y="462" class="s">Nearby Masjid Discovery + Cache</text>
+  </g>
+
+  <!-- Right Arrows -->
+  <path d="M846 144 L944 144" class="line"/>
+  <path d="M846 229 L944 229" class="line"/>
+  <path d="M846 311 L944 311" class="line"/>
+  <path d="M846 393 L944 393" class="line"/>
+  <path d="M846 475 L944 475" class="line"/>
+  <path d="M846 557 L944 557" class="line"/>
+
+  <!-- Cron Trigger Bottom -->
+  <rect x="436" y="618" width="410" height="68" class="goldBox"/>
+  <text x="460" y="645" class="t" font-size="13">GitHub Actions Cron (*/15 * * * *)</text>
+  <text x="460" y="665" class="mono">POST /api/v1/faith/notifications/dispatch/ (Bearer CRON_SECRET)</text>
+  <path d="M641 618 L641 592" class="dash"/>
+
+  <!-- FCM back to App -->
+  <path d="M1112 196 C1112 80, 189 40, 189 124" class="dash"/>
+  <text x="640" y="88" text-anchor="middle" class="mono">FCM Push Delivery → Device Status Bar</text>
+</svg>

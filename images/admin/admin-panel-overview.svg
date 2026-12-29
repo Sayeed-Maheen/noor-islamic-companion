@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 880" width="1440" height="880" role="img" aria-labelledby="title desc">
+  <title id="title">NOOR Sanctuary Admin Panel UI Wireframe</title>
+  <desc>Django Unfold dark emerald and gold admin panel architecture showing sidebar, KPI cards, quick workspace, content editor, and system status.</desc>
+  <style>
+    .canvas { fill: #0E1714; }
+    .sidebar { fill: #121E1A; stroke: #283A33; }
+    .card { fill: #172520; stroke: #283A33; stroke-width: 1.5; rx: 12; }
+    .cardHover { fill: #1E3029; stroke: #0E7C5C; stroke-width: 1.2; rx: 10; }
+    .goldText { fill: #E6C875; font-family: Inter, system-ui, sans-serif; }
+    .text { fill: #ECF3EE; font-family: Inter, system-ui, sans-serif; }
+    .muted { fill: #9EB0A6; font-family: Inter, system-ui, sans-serif; }
+    .pillOk { fill: #0B3A2C; stroke: #158E69; stroke-width: 1; rx: 11; }
+    .pillText { fill: #8FD0AE; font: 600 10.5px Inter, system-ui, sans-serif; }
+    .navActive { fill: #1E3029; stroke: #158E69; rx: 8; }
+    .mono { fill: #9EB0A6; font: 500 10px 'JetBrains Mono', monospace; }
+  </style>
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#064633"/>
+      <stop offset="100%" stop-color="#0E7C5C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="880" class="canvas"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="268" height="880" class="sidebar"/>
+  <g transform="translate(22,22)">
+    <rect width="38" height="38" rx="10" fill="#0B6B50" stroke="#E6C875" stroke-width="1.2"/>
+    <text x="19" y="27" text-anchor="middle" font-family="Amiri, serif" font-size="22" font-weight="700" fill="#E6C875">ن</text>
+    <text x="50" y="18" class="text" font-size="14" font-weight="700">NOOR Sanctuary</text>
+    <text x="50" y="33" class="muted" font-size="10">Operations &amp; Content Studio</text>
+  </g>
+
+  <rect x="18" y="78" width="232" height="34" rx="8" fill="#0E1714" stroke="#283A33"/>
+  <text x="32" y="100" class="muted" font-size="11.5">Search apps and models…  Ctrl+K</text>
+
+  <!-- Nav Groups -->
+  <g transform="translate(18,132)">
+    <text x="8" y="14" class="goldText" font-size="10" font-weight="700" letter-spacing="1.2">HOME</text>
+    <rect y="24" width="232" height="34" class="navActive"/>
+    <text x="16" y="45" fill="#4EB182" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">Dashboard  (/admin/)</text>
+
+    <text x="8" y="88" class="goldText" font-size="10" font-weight="700" letter-spacing="1.2">CONTENT (CMS)</text>
+    <text x="16" y="114" class="text" font-size="12">All Content (EN / BN / AR)</text>
+    <text x="16" y="140" class="text" font-size="12">99 Names of Allah</text>
+    <text x="16" y="166" class="text" font-size="12">Content Items</text>
+    <text x="16" y="192" class="text" font-size="12">Sources &amp; Citations</text>
+    <text x="16" y="218" class="text" font-size="12">Categories</text>
+
+    <text x="8" y="256" class="goldText" font-size="10" font-weight="700" letter-spacing="1.2">USERS &amp; MODERATION</text>
+    <text x="16" y="282" class="text" font-size="12">Users &amp; Profile Photos</text>
+    <text x="16" y="308" class="text" font-size="12">Preferences</text>
+
+    <text x="8" y="346" class="goldText" font-size="10" font-weight="700" letter-spacing="1.2">NOTIFICATIONS</text>
+    <text x="16" y="372" class="text" font-size="12">Push Messages (FCM)</text>
+    <text x="16" y="398" class="text" font-size="12">Registered Devices</text>
+
+    <text x="8" y="436" class="goldText" font-size="10" font-weight="700" letter-spacing="1.2">LOGS &amp; SYSTEM</text>
+    <text x="16" y="462" class="muted" font-size="12">Email OTP Tokens</text>
+    <text x="16" y="488" class="muted" font-size="12">Prayer Records</text>
+    <text x="16" y="514" class="muted" font-size="12">Audit Trail (Workflow)</text>
+    <text x="16" y="540" class="muted" font-size="12">Staff Groups &amp; Roles</text>
+  </g>
+
+  <!-- Sidebar User Footer -->
+  <rect x="14" y="810" width="240" height="54" rx="10" fill="#172520" stroke="#283A33"/>
+  <circle cx="38" cy="837" r="14" fill="#0B6B50"/>
+  <text x="38" y="842" text-anchor="middle" class="goldText" font-size="12" font-weight="700">A</text>
+  <text x="60" y="833" class="text" font-size="11.5" font-weight="600">admin@noor.app</text>
+  <text x="60" y="848" class="muted" font-size="10">Superuser • Dark / Light</text>
+
+  <!-- Top Bar -->
+  <rect x="268" y="0" width="1172" height="58" fill="#121E1A" stroke="#283A33"/>
+  <text x="296" y="35" class="goldText" font-size="14" font-weight="700">Site Administration — Mobile-Responsive Drawer + Unfold Theme</text>
+  <text x="1410" y="35" text-anchor="end" class="muted" font-size="11">/admin/ • Staff-only</text>
+
+  <!-- Hero Banner -->
+  <rect x="298" y="80" width="1110" height="106" rx="14" fill="url(#heroGrad)"/>
+  <rect x="322" y="98" width="96" height="22" rx="11" fill="#032B1F"/>
+  <text x="370" y="113" text-anchor="middle" class="goldText" font-size="10" font-weight="700">NOOR ADMIN</text>
+  <text x="322" y="148" class="text" font-size="25" font-weight="800">Assalamu Alaikum</text>
+  <text x="322" y="169" fill="#DCE9E1" font-family="Inter, sans-serif" font-size="12.5">Manage users, review sourced religious content, and dispatch FCM push alerts from one calm workspace.</text>
+  <rect x="1228" y="114" width="152" height="40" rx="10" fill="#E6C875"/>
+  <text x="1304" y="139" text-anchor="middle" fill="#064633" font-family="Inter, sans-serif" font-size="13" font-weight="800">+ Add Content</text>
+
+  <!-- KPI Row -->
+  <g transform="translate(298,206)">
+    <rect width="262" height="96" class="card"/>
+    <text x="20" y="28" class="muted" font-size="10.5" font-weight="700" letter-spacing="1">USERS</text>
+    <text x="20" y="64" class="text" font-size="30" font-weight="800">1,248</text>
+    <text x="20" y="82" class="muted" font-size="11">Verified • New this week • Avatars</text>
+
+    <rect x="282" width="262" height="96" class="card"/>
+    <text x="302" y="28" class="muted" font-size="10.5" font-weight="700" letter-spacing="1">PUBLISHED CONTENT</text>
+    <text x="302" y="64" class="text" font-size="30" font-weight="800">399</text>
+    <text x="302" y="82" class="muted" font-size="11">99 Names • Dua • Azkar • Stories</text>
+
+    <rect x="564" width="262" height="96" class="card"/>
+    <text x="584" y="28" class="muted" font-size="10.5" font-weight="700" letter-spacing="1">PUSH DEVICES</text>
+    <text x="584" y="64" class="text" font-size="30" font-weight="800">842</text>
+    <text x="584" y="82" class="muted" font-size="11">Active Android &amp; iOS FCM tokens</text>
+
+    <rect x="846" width="264" height="96" class="card"/>
+    <text x="866" y="28" class="muted" font-size="10.5" font-weight="700" letter-spacing="1">PRAYERS TODAY</text>
+    <text x="866" y="64" class="text" font-size="30" font-weight="800">3,190</text>
+    <text x="866" y="82" class="muted" font-size="11">Prayer logs • Bookmarks • Tasbeeh</text>
+  </g>
+
+  <!-- Quick Workspace Grid -->
+  <text x="298" y="334" class="muted" font-size="11" font-weight="700" letter-spacing="1.2">QUICK WORKSPACE</text>
+  <g transform="translate(298,348)">
+    <rect width="356" height="106" class="cardHover"/>
+    <text x="20" y="30" class="text" font-size="14" font-weight="700">Users &amp; Profile Photos</text>
+    <text x="20" y="52" class="muted" font-size="11.5">Verify emails, suspend &amp; blacklist JWT</text>
+    <text x="20" y="69" class="muted" font-size="11.5">sessions, moderate avatars, assign roles.</text>
+    <text x="20" y="92" class="mono">/admin/accounts/user/</text>
+
+    <rect x="376" width="356" height="106" class="cardHover"/>
+    <text x="396" y="30" class="text" font-size="14" font-weight="700">99 Names of Allah</text>
+    <text x="396" y="52" class="muted" font-size="11.5">Guided Arabic RTL, transliteration,</text>
+    <text x="396" y="69" class="muted" font-size="11.5">fojilot, Dua example &amp; citations.</text>
+    <text x="396" y="92" class="mono">?content_item__module__code__exact=allah_names</text>
+
+    <rect x="752" width="358" height="106" class="cardHover"/>
+    <text x="772" y="30" class="text" font-size="14" font-weight="700">Dua, Azkar &amp; Islamic Stories</text>
+    <text x="772" y="52" class="muted" font-size="11.5">Source-guarded publishing workflow:</text>
+    <text x="772" y="69" class="muted" font-size="11.5">Draft → In Review → Published → Archived.</text>
+    <text x="772" y="92" class="mono">?content_item__module__code__exact=dua | azkar | stories</text>
+  </g>
+
+  <!-- Two Detail Wireframes: Content Editor & Push Dispatch -->
+  <g transform="translate(298,478)">
+    <!-- Left: Guided Content Form -->
+    <rect width="546" height="286" class="card"/>
+    <text x="22" y="32" class="goldText" font-size="12.5" font-weight="700">GUIDED CONTENT EDITOR (LocalizedContentAdminForm)</text>
+    <rect x="22" y="48" width="502" height="44" rx="8" fill="#0E1714" stroke="#283A33"/>
+    <text x="34" y="67" class="muted" font-size="10">1. Basic Info</text>
+    <text x="34" y="83" class="text" font-size="11">content_item • language (en/bn/ar) • title • summary</text>
+
+    <rect x="22" y="102" width="502" height="90" rx="8" fill="#0E1714" stroke="#283A33"/>
+    <text x="34" y="121" class="muted" font-size="10">2. Islamic Content (Structured JSON builder)</text>
+    <text x="34" y="140" class="text" font-size="11">• Arabic Text (RTL)  • Transliteration / Pronunciation</text>
+    <text x="34" y="159" class="text" font-size="11">• Translation  • Fojilot / Spiritual Reflection</text>
+    <text x="34" y="178" class="text" font-size="11">• Dua Example  • Reference Citation  • Repeat Count</text>
+
+    <rect x="22" y="202" width="502" height="62" rx="8" fill="#0B3A2C" stroke="#158E69"/>
+    <text x="34" y="222" class="goldText" font-size="10.5" font-weight="700">3. MANDATORY SOURCE GUARD</text>
+    <text x="34" y="241" class="text" font-size="11">Cannot publish without ≥ 1 attributed ContentSource.</text>
+    <text x="34" y="256" class="muted" font-size="10">Every workflow transition logs an immutable ContentWorkflowEvent.</text>
+
+    <!-- Right: Push Notification Center -->
+    <rect x="566" width="544" height="286" class="card"/>
+    <text x="588" y="32" class="goldText" font-size="12.5" font-weight="700">PUSH NOTIFICATION DISPATCH (NotificationMessageAdmin)</text>
+    <rect x="588" y="48" width="500" height="58" rx="8" fill="#0E1714" stroke="#283A33"/>
+    <text x="600" y="69" class="text" font-size="11.5" font-weight="700">Channel: noor_remote_push_v2  (High Priority + Sound)</text>
+    <text x="600" y="88" class="muted" font-size="11">Categories: prayer • azkar • quran • general (+ route: "/dua")</text>
+
+    <rect x="588" y="118" width="500" height="58" rx="8" fill="#0B3A2C" stroke="#158E69"/>
+    <text x="600" y="140" class="text" font-size="11.5" font-weight="700">☑ Send via FCM immediately after saving</text>
+    <text x="600" y="159" class="muted" font-size="11">Checks user notification preferences + active device tokens.</text>
+
+    <rect x="588" y="188" width="500" height="76" rx="8" fill="#0E1714" stroke="#283A33"/>
+    <text x="600" y="209" class="muted" font-size="10.5" font-weight="700">SCHEDULED CRON DISPATCH</text>
+    <text x="600" y="229" class="mono">POST /api/v1/faith/notifications/dispatch/  (every 15 min)</text>
+    <text x="600" y="247" class="muted" font-size="10.5">Protected by hmac.compare_digest(CRON_SECRET) + SKIP LOCKED</text>
+  </g>
+
+  <!-- System Status Bar -->
+  <rect x="298" y="788" width="1110" height="68" class="card"/>
+  <text x="322" y="827" class="muted" font-size="11" font-weight="700" letter-spacing="1.2">SYSTEM STATUS</text>
+  <g transform="translate(465,810)">
+    <rect width="164" height="26" class="pillOk"/><text x="82" y="17" text-anchor="middle" class="pillText">● Neon PostgreSQL</text>
+    <rect x="178" width="142" height="26" class="pillOk"/><text x="249" y="17" text-anchor="middle" class="pillText">● Brevo Email</text>
+    <rect x="334" width="150" height="26" class="pillOk"/><text x="409" y="17" text-anchor="middle" class="pillText">● Firebase FCM</text>
+    <rect x="498" width="172" height="26" class="pillOk"/><text x="584" y="17" text-anchor="middle" class="pillText">● Quran Foundation</text>
+    <rect x="684" width="148" height="26" class="pillOk"/><text x="758" y="17" text-anchor="middle" class="pillText">● Sunnah.com</text>
+  </g>
+</svg>
