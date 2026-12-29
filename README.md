@@ -33,7 +33,7 @@
 ## Mobile App Preview
 
 <p align="center">
-  <img src="images/app-preview-mockup.svg" alt="NOOR Mobile App Preview Mockup" width="100%" />
+  <img src="images/app-preview.png" alt="NOOR Mobile App Preview" width="100%" />
 </p>
 
 <table>
@@ -57,16 +57,15 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="images/app/digital-tasbeeh.png" alt="Digital Tasbeeh" width="220" /><br />
-  <sub><b>Digital Tasbeeh</b> — Calm counter with targets &amp; saved sessions</sub>
-</p>
-
 ---
 
 ## Admin Studio (NOOR Sanctuary)
 
 Custom **Django Unfold** admin dashboard styled with NOOR's emerald-and-gold palette (Light & Dark mode, mobile responsive) for managing multilingual content, verified sources, users, and push announcements.
+
+<p align="center">
+  <img src="images/admin/admin-preview.png" alt="NOOR Admin Studio Preview" width="100%" />
+</p>
 
 <p align="center">
   <img src="images/admin/admin-dashboard.png" alt="NOOR Admin Dashboard" width="100%" /><br />
@@ -76,10 +75,6 @@ Custom **Django Unfold** admin dashboard styled with NOOR's emerald-and-gold pal
 <p align="center">
   <img src="images/admin/admin-content-studio.png" alt="NOOR Content Studio" width="100%" /><br />
   <sub><b>Multilingual Content Studio</b> — Sourced Dua, Azkar, Stories &amp; 99 Names management</sub>
-</p>
-
-<p align="center">
-  <img src="images/admin/admin-panel-overview.svg" alt="NOOR Admin Panel UI Overview" width="100%" />
 </p>
 
 ---
