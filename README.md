@@ -33,29 +33,9 @@
 ## Mobile App Preview
 
 <p align="center">
-  <img src="images/app-preview.png" alt="NOOR Mobile App Preview" width="100%" />
+  <img src="images/app-preview.png" alt="NOOR Mobile App Preview" width="100%" /><br />
+  <sub><b>Home Dashboard</b> · <b>Prayer Times</b> (with prohibited-time alerts) · <b>Quran Reader</b> · <b>99 Names of Allah</b></sub>
 </p>
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="images/app/home-dashboard.png" alt="Home Dashboard" width="220" /><br />
-      <sub><b>Home Dashboard</b><br />Live prayer countdown, Hijri date &amp; quick tools</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="images/app/prayer-times.png" alt="Prayer Times" width="220" /><br />
-      <sub><b>Prayer Times</b><br />Daily Salah schedule &amp; prohibited-time alerts</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="images/app/quran-reader.png" alt="Quran Reader" width="220" /><br />
-      <sub><b>Quran Reader</b><br />Arabic script, phonetic guide, audio &amp; tafsir</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="images/app/allah-names.png" alt="99 Names of Allah" width="220" /><br />
-      <sub><b>99 Names of Allah</b><br />Reflections, duas &amp; verified citations</sub>
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -64,17 +44,8 @@
 Custom **Django Unfold** admin dashboard styled with NOOR's emerald-and-gold palette (Light & Dark mode, mobile responsive) for managing multilingual content, verified sources, users, and push announcements.
 
 <p align="center">
-  <img src="images/admin/admin-preview.png" alt="NOOR Admin Studio Preview" width="100%" />
-</p>
-
-<p align="center">
-  <img src="images/admin/admin-dashboard.png" alt="NOOR Admin Dashboard" width="100%" /><br />
-  <sub><b>Operations Dashboard</b> — Content pipeline, EN/BN/AR coverage parity &amp; push metrics</sub>
-</p>
-
-<p align="center">
-  <img src="images/admin/admin-content-studio.png" alt="NOOR Content Studio" width="100%" /><br />
-  <sub><b>Multilingual Content Studio</b> — Sourced Dua, Azkar, Stories &amp; 99 Names management</sub>
+  <img src="images/admin/admin-preview.png" alt="NOOR Admin Studio Preview" width="100%" /><br />
+  <sub><b>Operations Dashboard</b> (content pipeline, EN/BN/AR parity &amp; push metrics) · <b>Multilingual Content Studio</b></sub>
 </p>
 
 ---
