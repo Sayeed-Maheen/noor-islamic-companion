@@ -34,7 +34,7 @@
 
 <p align="center">
   <img src="images/app-preview.png" alt="NOOR Mobile App Preview" width="100%" /><br />
-  <sub><b>Home Dashboard</b> · <b>Prayer Times</b> (with prohibited-time alerts) · <b>Quran Reader</b> · <b>99 Names of Allah</b></sub>
+  <sub><b>Home Dashboard</b> · <b>Prayer Times</b> (with prohibited-time alerts) · <b>Quran Reader</b> · <b>99 Names of Allah</b> — Dark &amp; Light Mode</sub>
 </p>
 
 ---
@@ -73,10 +73,18 @@ Custom **Django Unfold** admin dashboard styled with NOOR's emerald-and-gold pal
 - **Multilingual & Accessible:** Full **English**, **Bangla**, and **Arabic (RTL)** localization with crafted Light and Dark themes plus Guest Mode support.
 
 ### Backend & Operations (Django REST + Vercel + Neon)
-- **REST API (135 OpenAPI endpoints):** JWT auth with rotation, throttled public/auth endpoints, normalized JSON error envelopes, and Swagger/OpenAPI schema.
+- **REST API (135 OpenAPI operations):** JWT auth with rotation, throttled public/auth endpoints, normalized JSON error envelopes, and Swagger/OpenAPI schema.
 - **Editorial Content Studio:** Role-based authoring & review workflow requiring verified Quran/Hadith citations before publishing.
 - **Push & Notification Engine:** Firebase Admin SDK integration with device registration, admin broadcast tools, and deduplicated server-side reminder enqueueing.
 - **Security Hardened:** Proxy SSL headers, scoped throttling, `select_for_update(skip_locked=True)` dispatch safety, and strict metadata/input validation.
+
+---
+
+## Engineering Challenges Solved
+
+- **Release-mode notification icons stripped by R8:** Debug builds showed all prayer alarms, while release APKs scheduled `0` alarms because R8 removed `noor_notif_large_icon`. Traced via `resources.txt`, added explicit `res/raw/keep.xml` rules plus a defensive runtime fallback, and paired with `AndroidScheduleMode.alarmClock` for reliable delivery on OEM devices.
+- **Serverless `401` timeouts caused by `Content-Length` mismatch:** Unauthenticated requests hung for 18s on Vercel HTTP/1.1 after a DRF exception middleware double-wrapped already-normalized JSON envelopes without updating `Content-Length`. Fixed idempotency and added regression tests, dropping `401` latency from `18s timeout` to `< 0.8s`.
+- **Offline-first prayer & location resilience:** Built keyed local caching (coordinates, madhhab, calculation method) with last-saved location fallback and smart network backoff so daily worship tools stay usable without internet or active GPS.
 
 ---
 

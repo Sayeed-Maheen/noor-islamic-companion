@@ -61,7 +61,7 @@
   <!-- Backend Layer -->
   <rect x="436" y="108" width="410" height="480" class="darkBox"/>
   <text x="462" y="142" class="tw">Django 5.2 + DRF (Vercel Serverless)</text>
-  <text x="462" y="162" fill="#E6C875" font-family="'JetBrains Mono', monospace" font-size="10.5">https://noor-backend-plum.vercel.app</text>
+  <text x="462" y="162" fill="#E6C875" font-family="'JetBrains Mono', monospace" font-size="10.5">https://api.noorapp.example</text>
 
   <g transform="translate(460,184)">
     <rect width="174" height="58" rx="10" fill="#0B5E46"/>
